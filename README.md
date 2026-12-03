@@ -46,6 +46,7 @@ It is available in the United States, Canada, Japan, Singapore, and Mexico to pe
 - [Introducing Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) 🎖️ - Launch announcement from Meta's newsroom.
 - [How to Get Started with Muse](https://www.engadget.com/2256577/how-to-get-started-with-meta-s-new-ai-agent-muse/) - Engadget's walkthrough of setup and first tasks.
 - [How to get started with Muse](https://www.meta.com/help/superintelligence/1331373868832401/) 🎖️ - Official guide to side chats, reminders, files and artifacts, voice mode, and first-task tips.
+- [Muse Invite Code Guide](https://kouseidegozaru-jp.github.io/muse-invite/) - A maintained guide with a working invite code, redemption steps, and FAQ (Japanese/English).
 
 ## Community
 
