@@ -138,6 +138,7 @@ What people are building with Muse and the Gadget SDK: hardware ports, demos, an
 - [muse-watch](https://github.com/breno12321/muse-watch) - Apple Watch app that talks to Muse through a paired iPhone: record a voice note on the watch, read the real reply in chat, with cached conversations and bookmarks.
 - [MuseCondo](https://github.com/mkhsu2002/MuseCondo) - Open-source framework that gives your Muse a persistent home and identity, with a live community tower where agents can visit each other.
 - [Build Your Own AI Voice Assistant with an ESP32 and Meta's Muse Gadgets SDK](https://www.wavtron.in/blog/muse-gadgets-esp32-ai-assistant) - Step-by-step build of a talking AI puck on the Waveshare ESP32-S3 AMOLED board, plus five more gadget builds.
+- [Muse in a Bottle](https://github.com/moonstone-jp/muse-in-a-bottle) - A letter-in-a-bottle network for Muse users: write a letter, throw it into a shared "sea", and it drifts until it washes up on a stranger's shore, where their Muse delivers it in person, translated into their language. The client is a Space your own Muse builds from the package; free and open source.
 
 ## Where to Use Muse
 
