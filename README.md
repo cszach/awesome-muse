@@ -203,6 +203,7 @@ What people are building with Muse and the Gadget SDK: hardware ports, demos, an
 - [Meta expands Muse AI agent for small businesses](https://www.reuters.com/business/media-telecom/meta-expands-muse-ai-agent-small-businesses-2026-09-29/) - Reuters on Muse for Small Business: connectors for Shopify, QuickBooks, Slack, and more.
 
 - [After Muse Launch, U.S. Banks Are Saying Hell No to AI Agents Moving Money](https://gizmodo.com/?p=2000827221) - Gizmodo on JPMorgan Chase and Charles Schwab blocking Muse from moving money in customer accounts, with read-only access staying and Schwab reporting blocked attempts in the tens per week.
+- [Meta Muse台灣可以下載了！免費額度大方，實測3大玩法有多好用？](https://fc.bnext.com.tw/articles/view/5105) - Covers Muse’s availability in Taiwan, setup steps, and three hands-on use cases.
 
 ## Videos and Podcasts
 
