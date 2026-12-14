@@ -31,11 +31,11 @@ Muse takes goals in plain language and gets them done across your apps and the w
 
 ## About Muse
 
-As of November 2026:
+As of December 2026:
 
 Muse is a personal AI agent that acts on goals you describe in plain language, using a browser and your connected apps, and keeps working after you leave the app. Read-only and low-risk steps run on their own; actions that send, buy, or share information stop and wait for your approval. Each user's tasks run in an isolated cloud computer, powered by Meta's Muse Spark models.
 
-It is available in the United States, Canada, Japan, Singapore, and Mexico to people 18 and older with a Meta account, on mobile, Mac, Apple Watch, and Wear OS, with a free tier and paid Power and Maximum plans.
+It is available in the United States, Canada, Japan, Singapore, Mexico, and Taiwan to people 18 and older with a Meta account, on mobile, Mac, Apple Watch, and Wear OS, with a free tier and paid Power and Maximum plans.
 
 ## Getting Started
 
@@ -88,6 +88,8 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 - [gadget-tuya-cloud-devices](https://github.com/tuya/tuya-openclaw-skills/tree/master/platforms/muse) - Open-source skill that lets Muse query and control Tuya smart-home devices in plain language with a free API key, no local setup.
 
 
+- [s3-blob-store](https://github.com/cmeans/s3-blob-store) - Ciphertext blob store on Amazon S3 behind a Lambda Function URL that Muse can reach as a custom connector, with no AWS credentials of its own.
+
 ## Community Tools
 
 Open-source projects built for Muse. Review the code and the permissions a tool asks for before you connect it.
@@ -107,6 +109,7 @@ Open-source projects built for Muse. Review the code and the permissions a tool 
 - [english-exam-coach](https://github.com/masudahiroto/english-exam-coach) - Muse skill that runs IELTS-style English exam practice with timed stages, scoring, and learner adaptation, no external API key needed.
 - [muse-tidy-up](https://github.com/gaspanik/muse-tidy-up-skill) - Muse skill that restructures a Figma frame into a clean auto-layout hierarchy, no Figma AI credits needed.
 - [Credential Lockbox](https://github.com/credential-lockbox/credential-lockbox) - Skill and scripts for handing Muse service credentials as public-key ciphertext that it decrypts only in memory at use, keeping the plaintext out of the chat.
+- [Council Framework](https://github.com/mindyg/council-framework) - Framework for organizing a personal agent into named lanes with privacy boundaries, report rhythms, and a migration runbook for existing side chats.
 
 Find more on the [`meta-muse` topic](https://github.com/topics/meta-muse).
 
