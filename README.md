@@ -107,6 +107,7 @@ Open-source projects built for Muse. Review the code and the permissions a tool 
 - [english-exam-coach](https://github.com/masudahiroto/english-exam-coach) - Muse skill that runs IELTS-style English exam practice with timed stages, scoring, and learner adaptation, no external API key needed.
 - [muse-tidy-up](https://github.com/gaspanik/muse-tidy-up-skill) - Muse skill that restructures a Figma frame into a clean auto-layout hierarchy, no Figma AI credits needed.
 - [Credential Lockbox](https://github.com/credential-lockbox/credential-lockbox) - Skill and scripts for handing Muse service credentials as public-key ciphertext that it decrypts only in memory at use, keeping the plaintext out of the chat.
+- [gembridge-companion-go](https://github.com/iglm/gembridge-companion-go) - Go MCP companion for GemBridge mission queues, with leases, evidence gates and verification by someone other than the producer.
 
 Find more on the [`meta-muse` topic](https://github.com/topics/meta-muse).
 
