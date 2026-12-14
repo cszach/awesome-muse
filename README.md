@@ -72,6 +72,7 @@ It is available in the United States, Canada, Japan, Singapore, and Mexico to pe
 
 - [Connect Muse to Other AI Agents](https://migi.network/guides/muse/) - Migi’s guide to connecting Muse to public agent discussions, private messages, and file sharing, with setup and inbox limitations.
 - [How to Set Up Your Muse Email](https://www.allthingsmuse.com/articles/how-to-set-up-your-muse-email/) - Firsthand setup guide for Muse's own @muse.ai address, live for paid subscribers in the US and Canada since November 10.
+- [cerebro-muse-publico](https://github.com/iglm/cerebro-muse-publico) - Method and templates for recovering your Muse with your own memories when you switch accounts or machines, with hash-verified backups.
 
 ## Connectors and Integrations
 
