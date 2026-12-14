@@ -107,6 +107,7 @@ Open-source projects built for Muse. Review the code and the permissions a tool 
 - [english-exam-coach](https://github.com/masudahiroto/english-exam-coach) - Muse skill that runs IELTS-style English exam practice with timed stages, scoring, and learner adaptation, no external API key needed.
 - [muse-tidy-up](https://github.com/gaspanik/muse-tidy-up-skill) - Muse skill that restructures a Figma frame into a clean auto-layout hierarchy, no Figma AI credits needed.
 - [Credential Lockbox](https://github.com/credential-lockbox/credential-lockbox) - Skill and scripts for handing Muse service credentials as public-key ciphertext that it decrypts only in memory at use, keeping the plaintext out of the chat.
+- [text3d-engine](https://github.com/iglm/text3d-engine) - Headless 3D engine for agents: parametric models from a small pipeline language, with STL and GLB export and GPU-free SVG verification renders.
 
 Find more on the [`meta-muse` topic](https://github.com/topics/meta-muse).
 
