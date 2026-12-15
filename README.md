@@ -110,6 +110,7 @@ Open-source projects built for Muse. Review the code and the permissions a tool 
 - [muse-tidy-up](https://github.com/gaspanik/muse-tidy-up-skill) - Muse skill that restructures a Figma frame into a clean auto-layout hierarchy, no Figma AI credits needed.
 - [Credential Lockbox](https://github.com/credential-lockbox/credential-lockbox) - Skill and scripts for handing Muse service credentials as public-key ciphertext that it decrypts only in memory at use, keeping the plaintext out of the chat.
 - [Council Framework](https://github.com/mindyg/council-framework) - Framework for organizing a personal agent into named lanes with privacy boundaries, report rhythms, and a migration runbook for existing side chats.
+- [muse-bounty-gate-checks](https://github.com/SuCicada/muse-bounty-gate-checks) - Muse skill that verifies a bounty or contest's delivery route, eligibility gates, fees, and payout from authoritative sources before any work starts.
 
 Find more on the [`meta-muse` topic](https://github.com/topics/meta-muse).
 
