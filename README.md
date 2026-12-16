@@ -90,6 +90,8 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 
 - [s3-blob-store](https://github.com/cmeans/s3-blob-store) - Ciphertext blob store on Amazon S3 behind a Lambda Function URL that Muse can reach as a custom connector, with no AWS credentials of its own.
 
+- [Switchboard](https://useswitchboard.chat) - Bring Muse and every other agent you use to every messaging app — like Telegram, WhatsApp, iMessage and RCS.
+
 ## Community Tools
 
 Open-source projects built for Muse. Review the code and the permissions a tool asks for before you connect it.
