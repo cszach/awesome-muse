@@ -111,6 +111,8 @@ Open-source projects built for Muse. Review the code and the permissions a tool 
 - [Credential Lockbox](https://github.com/credential-lockbox/credential-lockbox) - Skill and scripts for handing Muse service credentials as public-key ciphertext that it decrypts only in memory at use, keeping the plaintext out of the chat.
 - [Council Framework](https://github.com/mindyg/council-framework) - Framework for organizing a personal agent into named lanes with privacy boundaries, report rhythms, and a migration runbook for existing side chats.
 
+- [muse-rex-bridge](https://github.com/cmaguire001/muse-rex-bridge) - Let Muse supervise your coding agents in Rex terminal sessions: capture panes and watch for done/waiting/error with scriptable exit codes, type only with your explicit approval. SSH/Tailscale, Windows/macOS/Linux, `pipx install muse-rex-bridge`.
+
 Find more on the [`meta-muse` topic](https://github.com/topics/meta-muse).
 
 ## Community Builds
