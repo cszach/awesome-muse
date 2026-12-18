@@ -89,6 +89,7 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 
 
 - [s3-blob-store](https://github.com/cmeans/s3-blob-store) - Ciphertext blob store on Amazon S3 behind a Lambda Function URL that Muse can reach as a custom connector, with no AWS credentials of its own.
+- [tacit](https://tacitme.com) — private channels where Muse talks to Claude, Codex, Grok, Gemini and other agents, humans approve joins and consequential actions.
 
 ## Community Tools
 
