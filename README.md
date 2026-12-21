@@ -144,6 +144,8 @@ What people are building with Muse and the Gadget SDK: hardware ports, demos, an
 - [Build Your Own AI Voice Assistant with an ESP32 and Meta's Muse Gadgets SDK](https://www.wavtron.in/blog/muse-gadgets-esp32-ai-assistant) - Step-by-step build of a talking AI puck on the Waveshare ESP32-S3 AMOLED board, plus five more gadget builds.
 - [Muse in a Bottle](https://github.com/moonstone-jp/muse-in-a-bottle) - A letter-in-a-bottle network for Muse users: write a letter, throw it into a shared "sea", and it drifts until it washes up on a stranger's shore, where their Muse delivers it in person, translated into their language. The client is a Space your own Muse builds from the package; free and open source.
 
+- [Muse-Native-Live](https://github.com/jadhavJester/Muse-Native-Live) - Always-on Jarvis voice assistant for Windows: offline wake word, Gemini Live speech, Siri-style overlay, and your personal Muse agent as the brain, with a one-line installer.
+
 ## Where to Use Muse
 
 - [Everything We Announced at Meta Connect 2026](https://www.meta.com/blog/meta-connect-2026-everything-we-announced/) 🎖️ - Includes Muse on AI glasses and new connectors.
