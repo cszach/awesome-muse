@@ -89,6 +89,7 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 
 
 - [s3-blob-store](https://github.com/cmeans/s3-blob-store) - Ciphertext blob store on Amazon S3 behind a Lambda Function URL that Muse can reach as a custom connector, with no AWS credentials of its own.
+- [wa2agent](https://wa2agent.link/connect/muse) - Free, encrypted WhatsApp access for your AI agent: Muse reads new messages from the WhatsApp chats and groups you pick, added as a custom connector at `https://wa2agent.link/mcp`.
 
 ## Community Tools
 
