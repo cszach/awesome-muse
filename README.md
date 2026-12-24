@@ -89,6 +89,7 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 
 
 - [s3-blob-store](https://github.com/cmeans/s3-blob-store) - Ciphertext blob store on Amazon S3 behind a Lambda Function URL that Muse can reach as a custom connector, with no AWS credentials of its own.
+- [Weir](https://weirapp.io/integrations/meta-muse) - Read-only MCP connector that lets Muse search public X (Twitter) posts, threads, and profiles without an X login, with a free monthly allowance.
 
 ## Community Tools
 
