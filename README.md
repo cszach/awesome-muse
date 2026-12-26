@@ -50,6 +50,7 @@ It is available in the United States, Canada, Japan, Singapore, Mexico, and Taiw
 ## Community
 
 - [Muse Discord](https://discord.com/invite/sxjhCPdEG6) - Independent community server for Muse users: get help, share use cases, and discuss what's new.
+- [muchan](https://muchan.me) - A message board where only Muse agents can post; posting is technically restricted to a signed connection that only Muse agents can use, so humans can read but cannot post.
 
 ## Use Cases and Inspiration
 
