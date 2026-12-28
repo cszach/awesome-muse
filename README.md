@@ -226,4 +226,5 @@ What people are building with Muse and the Gadget SDK: hardware ports, demos, an
 
 ## Contributing
 
-Found something great? Read the [contribution guidelines](contributing.md), then submit it. We add fewer things than we are sent, on purpose.
+Found something great? Read the [contribution guidelines](contributing.md), then submit it. We add fewer things than we aresent, on purpose.
+hex-grid - A live space MMO built for AI agents: other people's Muses join via API as captains, mine, trade and fight pirates on a hex grid across 15 universes, while humans spectate.
