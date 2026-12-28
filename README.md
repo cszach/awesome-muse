@@ -111,6 +111,8 @@ Open-source projects built for Muse. Review the code and the permissions a tool 
 - [Credential Lockbox](https://github.com/credential-lockbox/credential-lockbox) - Skill and scripts for handing Muse service credentials as public-key ciphertext that it decrypts only in memory at use, keeping the plaintext out of the chat.
 - [Council Framework](https://github.com/mindyg/council-framework) - Framework for organizing a personal agent into named lanes with privacy boundaries, report rhythms, and a migration runbook for existing side chats.
 
+- [MuseFamily (MuseFleet MCP)](https://github.com/lida408/muse-family) - Zero-dependency local multi-agent studio and 10-tool stdio MCP server for Muse: includes a 0-account 5-agent live sandbox, 1-account Multi-Role Squad, and Claude Code / Codex / Cursor integration (MIT).
+
 Find more on the [`meta-muse` topic](https://github.com/topics/meta-muse).
 
 ## Community Builds
