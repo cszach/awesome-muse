@@ -80,6 +80,7 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 - [Meta AI Connectors](https://dev.meta.ai/products/connectors) 🎖️ - Developer platform for building connectors that Muse can use.
 - [What the Muse Connector Application Asks For](https://stacktr.ee/blog/muse-connector-platform) - Walkthrough of the connector platform's application form.
 - [dowser](https://github.com/harris-ryder/dowser) - Read-only MCP connector that finds the money hiding in your life; works with Muse and other agents.
+- [M Dev Labs Connectors](https://mauldin.dev/connectors) - Pre-packed custom connectors for Muse (Square, Jobber, and custom builds), delivered as audited packages: SHA-256 manifest committed before payment, your Muse verifies every file before installing, and your credentials never leave your side.
 - [muse-linkedin-connector](https://github.com/gops22/muse-linkedin-connector) - Custom connector linking Muse to LinkedIn.
 - [muse-discord](https://github.com/cszach/muse-discord) - Open-source base for running your Muse as a Discord bot: mention and DM replies, welcome and media-generation plugins, and a watchdog that keeps it online 24/7.
 - [muse-atlassian-skill](https://github.com/RobertDeRose/muse-atlassian-skill) - Workspace skills giving Muse Jira and Confluence access: search, read, create, and update from chat.
