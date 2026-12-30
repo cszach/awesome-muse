@@ -89,6 +89,7 @@ Connectors give Muse access to your services, such as email, calendar, shopping,
 
 
 - [s3-blob-store](https://github.com/cmeans/s3-blob-store) - Ciphertext blob store on Amazon S3 behind a Lambda Function URL that Muse can reach as a custom connector, with no AWS credentials of its own.
+- [Muse Custom Connectors](https://github.com/JaiminBrahmbhatt/muse-custom-connectors) - Catalog of 200 community custom connectors and 375 official Muse connectors, with setup prompts, permission scope tags, per-connector pages, and a changelog.
 
 ## Community Tools
 
